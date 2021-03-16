@@ -1,7 +1,7 @@
 # Requisitos funcionais
 
 ## Visão do administrador.
-1. Incluir, excluir, atualizar e visualizar medicamentos (crud);
+1. Incluir, visualizar, atualizar e excluir medicamentos (crud);
 2. Vendas totais (Valor total, ticket médio e unidades vendidas);
 3. Vendas por vendedor (Valor total, ticket médio e unidades vendidas) - organizadas em ranking.
 
